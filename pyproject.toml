@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qingce"
+version = "0.1.0"
+description = "青册 qingce：XLSX 引用级解析 MCP——格格可溯＋内容哈希，纯标准库单文件"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["mcp", "xlsx", "excel", "parser", "auditability"]
+
+[project.scripts]
+qingce = "qingce:main"
+
+[tool.setuptools]
+py-modules = ["qingce"]
